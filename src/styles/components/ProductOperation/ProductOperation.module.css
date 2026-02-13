@@ -1,0 +1,130 @@
+.productOperation {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  cursor: pointer;
+  color: #333;
+  gap: 30px;
+}
+
+.filterSection,
+.sortSection {
+  flex: 1;
+  min-width: 200px;
+}
+
+.filterSection h4,
+.sortSection h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.filterSection select,
+.sortSection select {
+  width: 100%;
+  padding: 8px;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.filterSection select option:checked,
+.sortSection select option:checked {
+  background: transparent;
+  color: #333;
+  font-weight: bold;
+}
+
+.filterSection select option:hover {
+  background-color: transparent;
+  font-weight: bold;
+}
+
+.priceDisplay {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+}
+
+:global(.range-slider .range-slider__range) {
+  height: 60% !important;
+}
+
+:global(.range-slider .range-slider__thumb) {
+  width: 18px !important;
+  height: 18px !important;
+}
+
+.clearButton {
+  padding: 10px 24px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-end;
+}
+
+.clearButton:hover {
+  background: #c82333;
+  transform: scale(1.02);
+}
+
+.clearButton:active {
+  transform: scale(0.98);
+}
+
+/* Active Filter Tags */
+.activeFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.filterLabel {
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.chip {
+  background: #f1f5f9;
+  padding: 6px 10px;
+  border: 1px solid #333;
+  border-radius: 20px;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chip button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .productOperation {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .clearButton {
+    width: fit-content;
+    align-self: flex-start;
+  }
+}
